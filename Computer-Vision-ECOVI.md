@@ -1,5 +1,3 @@
-Computer Vision ECOVI
-
 [Requirements and installation tips.](Requirements)
 
 [Tutorial 1. CV: Introduction to DisCODe. Image Processing.](Tutorial1)
