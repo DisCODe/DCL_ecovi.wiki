@@ -8,13 +8,15 @@ In this tutorial you will learn how to run and stop DisCODe tasks with the use o
 ## The structure of directories
 The most important directories (from the ECOVI tutorials point of view) are presented as the structure below.
 
-| %ICON{folder}% *home* | |
-| %ICON{dot_ur}% %ICON{folder}% _[username]_ | your home directory |
-| %ICON{empty}%%ICON{dot_udr}% %ICON{folder}% *DisCODe* | base directory contining the DisCODe sources |
-| %ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *DCL* | base directory of all DCLs (component libraries) |
-| %ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *ecovi* | |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_udr}% %ICON{folder}% *tasks* | directory containing ecovi-related tasks |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *data* | directory containing ecovi-related datasets |
+| Path | Description |
+| --- | --- |
+| /home | |
+| /home/**[username]** | your home directory |
+| /home/[username]/**DisCODe** | base directory contining the DisCODe sources |
+| /home/[username]/**DCL** | base directory of all DCLs (component libraries) |
+| /home/[username]/DCL/**ecovi** | |
+| /home/[username]/DCL/ecovi/**tasks** | directory containing ecovi-related tasks |
+| /home/[username]/DCL/ecovi/**data** | directory containing ecovi-related datasets |
 
 
 ## Running the DisCODe GUI
