@@ -25,5 +25,3 @@
    * [threshold](http://docs.opencv.org/modules/imgproc/doc/miscellaneous_transformations.html?highlight=threshold#double%20threshold%28InputArray%20src,%20OutputArray%20dst,%20double%20thresh,%20double%20maxval,%20int%20type%29) Documentation of the OpenCV function
    * Description of [RGB colour space](http://en.wikipedia.org/wiki/RGB_color_space)
    * Description of [HSV colour space](http://en.wikipedia.org/wiki/HSV_color_space)
-   * Description of [mathematical morphology](http://en.wikipedia.org/wiki/Mathematical_morphology)
-   * [morphologyEx](http://docs.opencv.org/modules/imgproc/doc/filtering.html?highlight=morphology#void%20morphologyEx%28InputArray%20src,%20OutputArray%20dst,%20int%20op,%20InputArray%20kernel,%20Point%20anchor,%20int%20iterations,%20int%20borderType,%20const%20Scalar&%20borderValue%29) Documentation of the OpenCV function
