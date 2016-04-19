@@ -39,17 +39,11 @@ Components:
 
 ### 4.2 Prepare image
    * Open the ecovi/data/matching folder.
-| %ICON{folder}% *home* | |
-| %ICON{dot_ur}% %ICON{folder}% _[username]_ | your home directory |
-| %ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *DCL* | base directory of all DCLs (component libraries) |
-| %ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *ecovi* | |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *data* | directory containing ecovi-related datasets |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *matching* | directory for images used in this task |
    * Open image with GIMP.
    * Select the image segment that contains only the object of interest with the Rectangle selection tool (press "r").
    * Copy the selection (press "CTRL+c").
    * Paste the selection into new image (press "CTRL+SHIFT+v").
-   * Save image as <b><my_filename.png></b> in ecovi/data/matching folder (press "CTRL+SHIFT+s", remember to add the <b>png</b> extension!).
+   * Save image as <b>my_filename.png</b> in ecovi/data/matching folder (press "CTRL+SHIFT+e", remember to add the <b>png</b> extension!).
 
 ### 4.3 Recognize the object
    * Run the [<b>ecovi:t3/KinectFlann</b>](https://github.com/tkornuta/DCL_ecovi/blob/master/tasks/t3/KinectFlann.xml) task.
