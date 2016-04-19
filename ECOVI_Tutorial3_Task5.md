@@ -17,14 +17,8 @@ The goal of this tutorial is to
 ### 3.1 Prepare your own datasets
 
 #### 3.1.1 Prepare image
-   * Open the ecovi/data/letters folder.
-| %ICON{folder}% *home* | |
-| %ICON{dot_ur}% %ICON{folder}% _[username]_ | your home directory |
-| %ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *DCL* | base directory of all DCLs (component libraries) |
-| %ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *ecovi* | |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *data* | directory containing ecovi-related datasets |
-| %ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{empty}%%ICON{dot_ur}% %ICON{folder}% *letters* | directory for images used in this task |
-   * Create directories for training datasets of each of five letter classes (e.g. my_traning_x) and one for test dataset (e.g my_test)
+   * Open the `ecovi/data/letters` folder.
+   * Create directories for training datasets of each of five letter classes (e.g. `my_traning_x`) and one for test dataset (e.g `my_test`)
 
 #### 3.1.2 Retrieve image with letters.
 It may be one image, containing all letters from all datasets, including training and test.
