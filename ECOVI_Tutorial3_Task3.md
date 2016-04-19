@@ -10,7 +10,7 @@ Use FLANN for the recognition of a user obect.
 For this purpose:
    * save camera frame with object to a file,
    * crop the image so it will contain only the pixels belonging to the object.
-   * use the resulting image as a reference in the task of FLANN-based object recognition in miages retrieved from the RGB camera of the Kinect sensor.
+   * use the resulting image as a reference in the task of FLANN-based object recognition in images retrieved from the RGB camera of the Kinect sensor.
 
 ## 2. DisCODe tasks
    * [<b>ecovi:t3/KinectRGBViewer</b>](https://github.com/tkornuta/DCL_ecovi/blob/master/tasks/t3/KinectRGBViewer.xml) - for image retrieval.
