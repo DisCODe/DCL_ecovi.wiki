@@ -38,7 +38,7 @@ Components:
    * Press the <b>OnSaveImage0</b> button to write the currently retrieved frame to a file.
 
 ### 4.2 Prepare image
-   * Open the ecovi/data/matching folder.
+   * Open the `ecovi/data/matching` folder.
    * Open image with GIMP.
    * Select the image segment that contains only the object of interest with the Rectangle selection tool (press "r").
    * Copy the selection (press "CTRL+c").
