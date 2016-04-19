@@ -11,19 +11,15 @@ For this purpose you must generate its model and load it in the textured object 
 ### 1.1. Generation of a user object
    * Prepare your own JSON file containing the description of the object
 
-```
-- Exemplary file containing the desription of your object
+```json
 {
-- Name of the model
     "name": "lipton_green_tea_citrus",
-- Files containing textures for all six sides of cuboid
     "left": "left.jpg",
     "right": "right.jpg",
     "front": "front.jpg",
     "back": "back.jpg",
     "top": "top.jpg",
     "bottom": "bottom.jpg",
-- Real dimensions of your object
     "width": "150",
     "height": "60",
     "depth": "40"
@@ -44,15 +40,11 @@ For this purpose you must generate its model and load it in the textured object 
 
    * Create your own SIFTObjectModel JSON file 
 
-```
-- Exemplary SIFTObjectModel file
+```json
 {
-- Name and type of object model
     "name": "loyd_kinect",
     "type": "SIFTObjectModel",
-- Unused parameter (but must be present in file)
-    "mean_viewpoint_features_number": "155",
-- Names of files containing object model clouds
+    "mean_viewpoint_features_number": "1",
     "cloud_xyzsift": "lipton_xyzsift.pcd",
     "cloud_xyzrgb": "lipton_xyzrgb.pcd"
 }
