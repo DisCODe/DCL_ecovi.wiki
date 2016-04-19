@@ -43,15 +43,11 @@ There are several DisCODe tasks that facilitate the map generation.
 
 6. Generate a json file enabling to read the model of the scene as SIFT Object Model
 
-```
-- Exemplary SIFTObjectModel file
+```json
 {
-- Name and type of object model
     "name": "my_scene",
     "type": "SIFTObjectModel",
-- Unused parameter (but must be present in file)
     "mean_viewpoint_features_number": "1",
-- Names of files containing object model clouds
     "cloud_xyzsift": "my_scene_xyzsift.pcd",
     "cloud_xyzrgb": "my_scene_xyzrgb.pcd"
 }
@@ -65,23 +61,3 @@ Good luck! :)
 ## 
 Prev: [7.4: Merging RGB-D images on the basis of visual odometry with additional loop closure](ECOVI_Tutorial7_Task4)
 
-
-<script type="text/javascript">
-$.each($('.terminal'), function() {
-    var lines = $(this).html().split('\n');
-    var i = 0;
-    var output = "";
-    $.each(lines, function(){
-        line = String(this);
-        if (line) {
-            if (line.substring(0, 1) == '-') {
-                output += "<span class=\"bash-output\">" + line.substring(1) + "</span>\n";
-            } else {
-                output += "<span class=\"codeline\">" + line + "</span>\n";
-            }
-        }
-    });
-    $(this).html(output);
-});
-
-</script>
